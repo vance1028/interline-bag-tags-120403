@@ -1,0 +1,143 @@
+{
+  "tags": [
+    {
+      "serial": "V88",
+      "kind": "legacy-nfc",
+      "bag": "B11"
+    },
+    {
+      "serial": "V19",
+      "kind": "nfc-ble",
+      "bag": "B12"
+    }
+  ],
+  "legs": [
+    {
+      "bag": "B11",
+      "leg": "L1",
+      "rev": 8,
+      "to": "DO",
+      "valid": [
+        55,
+        181
+      ]
+    },
+    {
+      "bag": "B11",
+      "leg": "L2",
+      "rev": 9,
+      "to": "DX",
+      "valid": [
+        160,
+        290
+      ]
+    },
+    {
+      "bag": "B12",
+      "leg": "L2",
+      "rev": 11,
+      "to": "CA",
+      "valid": [
+        169,
+        255
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "id": "V",
+      "accept": [
+        "visual"
+      ],
+      "throughput": 2
+    },
+    {
+      "id": "N",
+      "accept": [
+        "visual",
+        "digital"
+      ],
+      "throughput": 1
+    },
+    {
+      "id": "stand",
+      "accept": [
+        "visual",
+        "digital"
+      ],
+      "throughput": 1,
+      "operator": true
+    }
+  ],
+  "events": [
+    {
+      "serial": "V88",
+      "at": 151,
+      "mode": "visual",
+      "leg": "L1",
+      "rev": 8,
+      "channel": "V"
+    },
+    {
+      "serial": "V88",
+      "at": 170,
+      "mode": "digital",
+      "leg": "L2",
+      "rev": 9,
+      "channel": "N"
+    },
+    {
+      "serial": "V88",
+      "at": 173,
+      "mode": "visual",
+      "leg": "L1",
+      "rev": 8,
+      "channel": "V"
+    },
+    {
+      "serial": "V19",
+      "at": 175,
+      "mode": "digital",
+      "leg": "L2",
+      "rev": 11,
+      "channel": "N"
+    }
+  ],
+  "prior": [
+    {
+      "bag": "B11",
+      "leg": "L1",
+      "carrier": "C4",
+      "at": 152,
+      "visualRev": 8
+    }
+  ],
+  "writeFacts": [
+    {
+      "serial": "V88",
+      "boot": "k8",
+      "rev": 9,
+      "page": 1,
+      "at": 165,
+      "hex": "4c323a393a4458000000000000000000"
+    },
+    {
+      "serial": "V19",
+      "boot": "p5",
+      "rev": 11,
+      "offset": 5,
+      "total": 9,
+      "at": 174,
+      "hex": "3a434100"
+    },
+    {
+      "serial": "V19",
+      "boot": "p5",
+      "rev": 11,
+      "offset": 5,
+      "total": 9,
+      "at": 182,
+      "hex": "3a434100"
+    }
+  ]
+}
